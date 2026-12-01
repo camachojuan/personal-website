@@ -11,7 +11,7 @@ const inProduct = [
 
 const inProcess = [
   { icon: Sparkles, text: "Agentic coding with Cursor and Claude Code — with the review discipline to match" },
-  { icon: Workflow, text: "Rapid prototypes that validate an idea in a matter of days" },
+  { icon: Workflow, text: "Rapid prototypes that validate an idea in days instead of weeks" },
   { icon: Plug, text: "MCP servers and integrations that plug AI into the tools teams already use" },
 ];
 

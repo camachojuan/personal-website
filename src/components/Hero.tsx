@@ -30,8 +30,9 @@ export function Hero() {
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
               I&apos;m Juan, a senior full-stack engineer with 18 years of shipping
-              web products. Today I help teams build AI features their users rely
-              on, and I use AI every day to build faster.
+              web products. Today I help teams turn AI from a flashy demo into a
+              feature their users rely on — and I use it every day to build
+              faster.
             </p>
           </Reveal>
 
