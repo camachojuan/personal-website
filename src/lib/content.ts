@@ -17,7 +17,7 @@ export const jobs: Job[] = [
     role: "Senior Full-Stack Engineer",
     period: "2021 — Now",
     summary:
-      "Technical partner for founders going from idea to launch. I architect and build products end to end — fintech, payments and data platforms, and more and more of them with AI at the core.",
+      "Technical partner for founders going from idea to launch. I architect and build products end to end across fintech, payments and data platforms, increasingly with AI at the core.",
     logo: { src: "/logos/piton-labs.svg", width: 1000, height: 375 },
   },
   {

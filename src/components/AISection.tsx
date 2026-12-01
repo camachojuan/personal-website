@@ -11,7 +11,7 @@ const inProduct = [
 
 const inProcess = [
   { icon: Sparkles, text: "Agentic coding with Cursor and Claude Code — with the review discipline to match" },
-  { icon: Workflow, text: "Rapid prototypes that validate an idea in days instead of weeks" },
+  { icon: Workflow, text: "Rapid prototypes that validate an idea in a matter of days" },
   { icon: Plug, text: "MCP servers and integrations that plug AI into the tools teams already use" },
 ];
 
@@ -31,8 +31,7 @@ export function AISection() {
             <span className="font-serif font-normal italic text-paper/70">AI in the process.</span>
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-paper/60">
-            The hard part of AI isn&apos;t calling a model, it&apos;s everything around it.
-            I pick the right model for the job, design the prompts and tools it works
+            Most of the work in an AI feature happens around the model. I pick the right model for the job, design the prompts and tools it works
             with, wire it into real systems, and measure whether it actually delivers.
           </p>
         </Reveal>

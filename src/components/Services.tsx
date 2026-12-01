@@ -10,7 +10,7 @@ import { Reveal } from "./Reveal";
 const services: { title: string; body: string; art: ReactNode; tags: string[] }[] = [
   {
     title: "AI-powered features",
-    body: "Assistants, smart search, document processing and agents that take real actions — built to be reliable, not just impressive in a demo.",
+    body: "Assistants, smart search, document processing and agents that take real actions, built to hold up in production.",
     art: <ChatIllustration />,
     tags: ["LLM APIs", "RAG", "Agents"],
   },

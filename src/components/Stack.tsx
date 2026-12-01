@@ -24,7 +24,7 @@ export function Stack() {
           <p className="font-mono text-xs tracking-wider text-accent uppercase">Toolbox</p>
           <h2 className="mt-4 text-4xl font-semibold tracking-tight text-balance md:text-5xl">
             The right tool,{" "}
-            <span className="font-serif font-normal italic">not the trendiest one.</span>
+            <span className="font-serif font-normal italic">for the job.</span>
           </h2>
           <p className="mt-5 max-w-md leading-relaxed text-muted">
             A TypeScript-first stack I know deeply, plus the judgment that only comes
